@@ -1,6 +1,3 @@
 .env
 venv/
 __pycache__/
-
-vector_store/*.faiss
-vector_store/*.pkl
